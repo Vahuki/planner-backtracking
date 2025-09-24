@@ -16,6 +16,8 @@ app.add_middleware(
 
 from typing import Optional
 
+import utils.transport
+import utils.session
 class Section(BaseModel):
     id: str
     teacher: str
